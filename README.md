@@ -1,16 +1,22 @@
 <div align="center">
-  <!-- Dark Anime Style Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d0d0d,100:1a1a1a&height=180&section=header&text=Arghya&fontColor=ffffff&fontSize=60&fontAlignY=35&desc=Synax%20Mode&descAlignY=60&descSize=18&animation=fadeIn" />
+  <!-- Top Dark Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d0d0d,100:1a1a1a&height=140&section=header&text=Arghya&fontColor=ffffff&fontSize=55&fontAlignY=35&desc=aarghya7&descAlignY=60&descSize=18&animation=fadeIn" />
+</div>
 
+<!-- Toji Banner -->
+<div align="center">
+  <img src="Baner.jpg" width="100%" style="border-radius: 10px; filter: grayscale(100%) contrast(120%);" alt="Toji Banner" />
+</div>
+
+<br>
+
+<div align="center">
   <!-- Badges -->
   <a href="https://github.com/aarghya7">
     <img src="https://img.shields.io/github/stars/aarghya7?style=for-the-badge&color=000000&labelColor=1a1a1a&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/aarghya7?tab=followers">
     <img src="https://img.shields.io/github/followers/aarghya7?style=for-the-badge&color=000000&labelColor=1a1a1a&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/aarghya7">
-    <img src="https://img.shields.io/badge/FOLLOWERS-3-000000?style=for-the-badge&labelColor=1a1a1a" />
   </a>
 </div>
 
@@ -21,9 +27,9 @@
 
   <table>
     <tr>
-      <!-- Monochrome Brain Art -->
-      <td width="150" align="center">
-        <img src="https://cdn-icons-png.flaticon.com/512/4341/4341139.png" width="120" style="filter: grayscale(100%) invert(100%);" />
+      <!-- Toji 1 Avatar Card -->
+      <td width="160" align="center">
+        <img src="Toji1.jpg" width="140" style="border-radius: 12px; filter: grayscale(100%) contrast(120%);" alt="Toji 1" />
       </td>
       <td align="left">
         <b>Hey there! I'm Arghya</b><br><br>
@@ -44,9 +50,9 @@
         🤖 <b>PROJECT_TWO</b> – A Discord bot that manages my server better than I manage my sleep schedule.<br>
         📄 <b>PROJECT_THREE</b> – RAG-based AI to read text files for me, because reading is hard.
       </td>
-      <!-- Monochrome Flame Art -->
+      <!-- Toji 2 Side Image -->
       <td width="120" align="center">
-        <img src="https://cdn-icons-png.flaticon.com/512/785/785116.png" width="90" style="filter: grayscale(100%) invert(100%);" />
+        <img src="Toji2.jpg" width="100" style="border-radius: 10px; filter: grayscale(100%) contrast(120%);" alt="Toji 2" />
       </td>
     </tr>
   </table>
@@ -74,13 +80,11 @@
 
 <div align="center">
   <h2>Contribution</h2>
-  <!-- Dark Contribution Graph -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=aarghya7&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true" />
 </div>
 
 <br>
 
 <div align="center">
-  <!-- Toji / Anime style bottom banner -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=120&section=footer" />
 </div>
